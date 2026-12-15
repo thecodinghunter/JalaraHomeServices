@@ -39,7 +39,7 @@ export function AppFooter() {
             <ul className="space-y-3 text-sm">
               <li className="flex items-center gap-3">
                 <Phone className="w-4 h-4 text-primary" />
-                <span className="text-muted-foreground">9106433706, 9687354521</span>
+                <span className="text-muted-foreground">9106433706</span>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="w-4 h-4 text-primary" />
